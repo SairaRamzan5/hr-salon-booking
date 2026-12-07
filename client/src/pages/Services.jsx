@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import api, { errMsg } from '../api';
 
-const CATEGORIES = ['All', 'Hair', 'Skin', 'Nails', 'Makeup', 'Spa', 'Bridal'];
+const CATEGORIES = ['All', 'Hair', 'Skin', 'Nails', 'Makeup', 'Spa', 'Bridal', 'Other'];
 
 export default function Services() {
   const [params, setParams] = useSearchParams();

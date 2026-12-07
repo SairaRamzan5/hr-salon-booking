@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
 
 const highlights = [
-  { t: 'Hair', d: 'Cuts, colour & treatments' },
-  { t: 'Skin', d: 'Facials that glow' },
-  { t: 'Nails', d: 'Manicure & pedicure' },
-  { t: 'Bridal', d: 'Your big day, perfected' },
+  { t: 'Hair', d: 'Cuts, colour, highlights and smoothing treatments' },
+  { t: 'Skin', d: 'Glow, cleansing and anti-aging facials' },
+  { t: 'Nails', d: 'Classic and gel manicures and pedicures' },
+  { t: 'Makeup', d: 'Soft glam, party and evening makeup looks' },
+  { t: 'Spa', d: 'Aromatherapy, hot stone and relaxing massage' },
+  { t: 'Bridal', d: 'Trials, makeup and styling for your big day' },
 ];
 
 export default function Home() {

@@ -9,7 +9,7 @@ export default function Navbar() {
     <header className="nav">
       <div className="container nav-inner">
         <Link to="/" className="brand">
-          Lumière<span>.</span>
+          HR Salon<span>.</span>
         </Link>
         <nav className="nav-links">
           <NavLink to="/services">Services</NavLink>
