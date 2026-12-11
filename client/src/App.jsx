@@ -47,7 +47,7 @@ export default function App() {
         </Routes>
       </main>
       <footer className="footer">
-        <div className="container">© {new Date().getFullYear()} Lumière Salon · Open daily 10:00 – 20:00</div>
+        <div className="container">© {new Date().getFullYear()} HR Salon - Beauty Service · Open daily 10:00 – 20:00</div>
       </footer>
     </>
   );
